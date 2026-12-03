@@ -12,7 +12,7 @@
 
 ## WorkBuddy 的 Skill
 
-[下载公司课题研究 Skill（WorkBuddy 同步包）](https://github.com/99dj464r56-cloud/company-research-skill/releases/download/company-research-v173-20261204/公司课题研究_Skill同步包_V1.7.3_20261203.zip)
+[下载公司课题研究 Skill（WorkBuddy 同步包）](https://github.com/99dj464r56-cloud/company-research-skill/releases/download/company-research-v173-20261204/company-research-workbuddy-v173-20261204.zip)
 
 此入口与仓库根目录是同一套规范，不建立第二套模板。ZIP解压后为“公司课题研究/”，入口是SKILL.md，连同references/和scripts/整体导入WorkBuddy使用的技能目录。先保存接收端旧技能；更新后以本套为有效入口，不同时启用旧排版规范。GitHub上传完成不代表WorkBuddy本地已经自动更新。
 
