@@ -9,3 +9,11 @@
 - scripts内为通用辅助检查。终版排版验收需要Python3及PyMuPDF；pdf_audit需要系统pdftotext；裸数字检测使用Python标准库。脚本通过不能替代实际PDF与图表复核，警告须判断，不可机械改稿。
 - 本包不含报告生成器、API凭据、项目绝对路径配置或某一课题的专属结论；不是一键生成所有研究报告的软件。
 - 同步是本地快照，不表示任何远端仓库或Bot已自动更新。导入前保存接收端现有技能，合并冲突时以最新用户约定为准，不运行双套互相竞争的模板。
+
+## WorkBuddy 的 Skill
+
+[下载公司课题研究 Skill（WorkBuddy 同步包）](https://github.com/99dj464r56-cloud/company-research-skill/releases/download/company-research-v173-20261204/公司课题研究_Skill同步包_V1.7.3_20261203.zip)
+
+此入口与仓库根目录是同一套规范，不建立第二套模板。ZIP解压后为“公司课题研究/”，入口是SKILL.md，连同references/和scripts/整体导入WorkBuddy使用的技能目录。先保存接收端旧技能；更新后以本套为有效入口，不同时启用旧排版规范。GitHub上传完成不代表WorkBuddy本地已经自动更新。
+
+本次同步包16个文件，SHA256：`2bc820196e5dd1e242187c891f99ee6505b36eec385fa06772a80f41de213b2d`。包名V1.7.3只标识同步批次；内容为通用研究技能，不包含该研究报告的正文、客户资料或研究资产。
