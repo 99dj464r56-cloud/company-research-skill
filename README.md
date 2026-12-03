@@ -1,6 +1,6 @@
 # 公司课题研究｜技能同步说明
 
-本目录是通用研究技能，入口为SKILL.md。研究结构、写作与排版一并维护，不另建平行排版标准。同步日期：2026-12-03。
+本目录是通用研究技能，入口为SKILL.md。研究结构、写作与排版一并维护，不另建平行排版标准。同步日期：2026-12-04。
 
 - 先读SKILL.md，按任务读取references；不要一次把全部模板当作硬性要求。
 - 用户本轮规则与项目已确认约定优先。已有报告不因本技能默认示例被重排、改题或删除原句。
@@ -12,8 +12,8 @@
 
 ## WorkBuddy 的 Skill
 
-[下载公司课题研究 Skill（WorkBuddy 同步包）](https://github.com/99dj464r56-cloud/company-research-skill/releases/download/company-research-v173-20261204/company-research-workbuddy-v173-20261204.zip)
+[下载公司课题研究 Skill（WorkBuddy 同步包）](https://github.com/99dj464r56-cloud/company-research-skill/releases/download/company-research-v18-20261204/company-research-workbuddy-v18-20261204.zip)
 
 此入口与仓库根目录是同一套规范，不建立第二套模板。ZIP解压后为“公司课题研究/”，入口是SKILL.md，连同references/和scripts/整体导入WorkBuddy使用的技能目录。先保存接收端旧技能；更新后以本套为有效入口，不同时启用旧排版规范。GitHub上传完成不代表WorkBuddy本地已经自动更新。
 
-本次同步包16个文件，SHA256：`2bc820196e5dd1e242187c891f99ee6505b36eec385fa06772a80f41de213b2d`。包名V1.7.3只标识同步批次；内容为通用研究技能，不包含该研究报告的正文、客户资料或研究资产。
+本次同步包16个文件，SHA256：`be4013b3cb8abf2dd65ae90e21d37d713da969c460f6a740d75839d1d10110c0`。包名V1.8只标识同步批次；内容为通用研究技能，不包含该研究报告的正文、客户资料或研究资产。
